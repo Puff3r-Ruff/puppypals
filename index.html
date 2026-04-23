@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Paws &amp; Shine Grooming</title>
+
+<link rel="stylesheet" href="style.1776933507247.css">
+
+ 
+
+
+
+<script id="RequiredScript">
+function toggleMenu() {
+  const menu = document.querySelector('.mobile-menu');
+  menu.style.display = menu.style.display === 'flex' ? 'none' : 'flex';
+}
+</script>
+
+</head>
+<body id="Sav">
+
+<!-- NAV -->
+<nav>
+  <p class="logo" style="cursor: text;">Paws &amp; Shine</p>
+  <ul class="" style="display: block;list-style: none;right: 20px;position: fixed;">
+    <li id="store-link" style="display: block; visibility: hidden;">
+      <a href="storeFront.html">Store</a>
+    </li>
+  </ul>
+</nav>
+
+
+<!-- HERO -->
+<section class="hero">
+  <img src="images/img_0.1776933507247.jpg" alt="Pet Grooming" style="cursor: pointer;">
+  <div class="hero-content">
+    <h1 class="" style="cursor: text;">Premium Pet Grooming</h1>
+    <p class="" style="cursor: text;">Gentle care, happy pets, and professional grooming for dogs &amp; cats.</p>
+    <button>Book Now</button>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="about-container">
+    <h2 class="about-title" style="cursor: text;">About Me</h2>
+
+    <!-- ⭐ Premium About Text Inserted -->
+    <p class="about-text" style="cursor: text;">
+      Welcome to Paws &amp; Shine Grooming, where professional grooming meets luxury pet care.  
+      We provide a calm, refined environment designed to give your pet a premium grooming experience.  
+      Our approach combines expert techniques, high‑quality products, and a gentle touch to ensure  
+      your pet looks flawless and feels relaxed from start to finish.
+    </p>
+
+    <button id="about-btn">Learn More</button>
+
+    <p id="extra-text" style="display: none; opacity: 0; transition: opacity 0.5s; cursor: text;" class="">
+      From breed‑specific styling to tailored coat and skin care, every service is crafted with  
+      precision, comfort, and exceptional attention to detail. We take the time to understand  
+      each pet’s needs, temperament, and routine so every appointment feels safe, soothing,  
+      and enjoyable. Because your pet deserves nothing less than the very best.
+    </p>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services" class="services">
+  <h2 class="" style="cursor: text;">Our Grooming Services</h2>
+  <div class="services-grid">
+    <div class="service-card">
+      <img src="images/img_1.1776933507247.jpg" style="cursor: pointer;">
+      <h3 class="" style="cursor: text;">Full Groom</h3>
+      <p class="" style="cursor: text;">Bath, haircut, nail trim, ear cleaning &amp; styling.</p>
+    </div>
+    <div class="service-card">
+      <img src="images/img_2.1776933507247.jpg" style="cursor: pointer;">
+      <h3 class="" style="cursor: text;">Bath &amp; Brush</h3>
+      <p class="" style="cursor: text;">Deep clean bath, blow dry &amp; full brushing.</p>
+    </div>
+    <div class="service-card">
+      <img src="images/img_3.1776933507247.jpg" style="cursor: pointer;">
+      <h3 class="" style="cursor: text;">Puppy Intro</h3>
+      <p class="" style="cursor: text;">Gentle grooming for puppies to get them comfortable.</p>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section id="gallery" class="gallery">
+  <h2 class="" style="cursor: text;">Happy Pets</h2>
+  <div class="gallery-grid">
+    <img src="images/img_4.1776933507247.jpg" style="cursor: pointer;">
+    <img src="images/img_5.1776933507247.jpg" style="cursor: pointer;">
+    <img src="images/img_6.1776933507247.jpg" style="cursor: pointer;">
+    <img src="images/img_7.1776933507247.jpg" style="cursor: pointer;">
+    <img src="images/img_8.1776933507247.jpg" style="cursor: pointer;">
+    <img src="images/img_9.1776933507247.jpg" style="cursor: pointer;">
+  </div>
+</section>
+
+<!-- CONTACT CTA -->
+<section id="contact" class="contact-cta">
+  <h2 class="" style="cursor: text;">Contact Us</h2>
+  <p class="" style="cursor: text;">We’re here to make your pets look and feel their best.</p>
+
+  <div style="margin-top: 30px; font-size: 1.2rem; line-height: 1.8;">
+    <strong>📞 Phone:</strong> <a href="tel:+353 00 000 0000">+353 00 000 0000</a><br>
+    <strong>📍 Address:</strong> Main Street, Your Address, Co. , Ireland<br>
+    <strong>⏰ Hours:</strong> Mon–Sat: 9am – 6pm
+  </div>
+
+  <button style="margin-top: 35px;">Book Appointment</button>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  © 2026 Paws &amp; Shine Grooming — All Rights Reserved
+</footer>
+  
+
+  
+  <!-- Floating editor panel -->
+
+
+  <!-- Stripe Payment Modal (hidden by default) -->
+  
+ 
+ <script id="RequiredScript">
+document.getElementById("about-btn").onclick = function () {
+  const extra = document.getElementById("extra-text");
+  if (extra.style.display === "none") {
+    extra.style.display = "block";
+    setTimeout(() => extra.style.opacity = "1", 10);
+    this.textContent = "Show Less";
+  } else {
+    extra.style.opacity = "0";
+    setTimeout(() => extra.style.display = "none", 500);
+    this.textContent = "Learn More";
+  }
+};
+
+fetch('storeFront.html', { method: 'HEAD' })
+  .then(response => {
+    if (response.ok) {
+      // File exists
+      document.getElementById('store-link').style.visibility = 'visible';
+    } else {
+      // File does NOT exist
+      document.getElementById('store-link').style.visibility = 'hidden';
+    }
+  })
+  .catch(() => {
+    // Network error or file missing
+    document.getElementById('store-link').style.visibility = 'hidden';
+  });
+</script>
+
+ 
+  
+
+  <!-- Blocker-proof Stripe module (loads from jsDelivr CDN) -->
+  
+
+
+<iframe name="__privateStripeController9701" frameborder="0" allowtransparency="true" scrolling="no" role="presentation" allow="payment *" src="https://js.stripe.com/v3/controller-with-preconnect-1f5353c38bae91ea5507096586888042.html#__shared_params__[version]=dahlia&amp;__shared_params__[light_experiment_assignments]=%7B%22token%22%3A%22a89ac2e6-f378-484f-8508-4fc05763f076%22%2C%22assignments%22%3A%7B%22link_ewcs_prewarm_experiment_v2%22%3A%22treatment%22%7D%7D&amp;apiKey=pk_test_51SmbYSRqySo1SbUl9zUatOFdeP2eN1jYSDT4gNWFjzDaPLMF4QaeXONAJ9Ii2QVz7Bugnhp11UFCCFyg625JGGGu00uMAvRXJq&amp;apiVersion=2026-03-25.dahlia&amp;stripeJsId=a89ac2e6-f378-484f-8508-4fc05763f076&amp;stripeObjId=sobj-8919bfd5-cf9d-45da-8da1-9574389b90a1&amp;firstStripeInstanceCreatedLatency=8&amp;controllerCount=1&amp;isCheckout=false&amp;stripeJsLoadTime=1776933492726&amp;manualBrowserDeprecationRollout=false&amp;mids[guid]=NA&amp;mids[muid]=8971c4ba-ef94-4f54-8648-59a0518c9b85da0ac5&amp;mids[sid]=71c23d09-e372-4f13-896d-5565d6adf123abecc7&amp;referrer=https%3A%2F%2Fwww.ideago.ie%2FDogGroomer%2FDogGroomer.html&amp;controllerId=__privateStripeController9701" aria-hidden="true" tabindex="-1" style="border: medium !important; margin: 0px !important; padding: 0px !important; width: 1px !important; min-width: 100% !important; overflow: hidden !important; display: block !important; visibility: hidden !important; position: fixed !important; height: 1px !important; pointer-events: none !important;"></iframe><iframe name="__privateStripeMetricsController9700" frameborder="0" allowtransparency="true" scrolling="no" role="presentation" allow="payment *" src="https://js.stripe.com/v3/m-outer-3437aaddcdf6922d623e172c2d6f9278.html#url=https%3A%2F%2Fwww.ideago.ie%2FDogGroomer%2FDogGroomer.html&amp;title=Paws%20%26%20Shine%20Grooming&amp;referrer=https%3A%2F%2Fwww.ideago.ie%2FTemplates&amp;muid=8971c4ba-ef94-4f54-8648-59a0518c9b85da0ac5&amp;sid=71c23d09-e372-4f13-896d-5565d6adf123abecc7&amp;version=6&amp;preview=false&amp;__shared_params__[version]=dahlia" aria-hidden="true" tabindex="-1" style="border: medium !important; margin: 0px !important; padding: 0px !important; width: 1px !important; min-width: 100% !important; overflow: hidden !important; display: block !important; visibility: hidden !important; position: fixed !important; height: 1px !important; pointer-events: none !important;"></iframe></body></html>
